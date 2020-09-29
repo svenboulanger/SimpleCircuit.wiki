@@ -26,7 +26,7 @@ A chain is a connected string of components. For example:
 ```
 GND <u> V1
 ```
-![example 1](https://svenboulanger.github.io/SimpleCircuit/images/sample_wiki_1.svg)
+![example 1](https://raw.githubusercontent.com/svenboulanger/SimpleCircuit/master/docs/images/sample_wiki_1.svg)
 
 This chain defines an anonymous ground, then a wire that goes up (`u`), and finally a named voltage source (`V1`). By default, the wire in this example will start in the "last" pin of the ground symbol, and will end in the "first" pin of the voltage source. The order of pins is internal to the program, often chosen in such a way to cover the most common cases.
 
@@ -35,6 +35,6 @@ If you want a wire to connect to specific pins, then you can choose to use the f
 ```
 R <r> [p]OA1[n] <l u> GND
 ```
-![example 2](https://svenboulanger.github.io/SimpleCircuit/images/sample_wiki_2.svg)
+![example 2](https://raw.githubusercontent.com/svenboulanger/SimpleCircuit/master/docs/images/sample_wiki_2.svg)
 
 The first wire to the right (`<r>`) starts in the final pin of the resistor, and will end in pin `p` of the named opamp `OA1` (this is the positive pin). The second wire (`<l u>`) starts in the pin `n` of the same opamp (this is the negative input) and then goes on to the ground symbol.
