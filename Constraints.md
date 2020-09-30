@@ -1,1 +1,1 @@
-# Constraints
+You can add constraints to the SimpleCircuit script to align or fix parts of the circuit to your liking.
