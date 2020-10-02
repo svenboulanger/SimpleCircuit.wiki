@@ -6,7 +6,7 @@ Components can be **anonymous**, or **names**. If you give a component the short
 
 ## Referring pins
 
-Pins can be referred to by using `[` and `]`. For example, `R1[p]` references the pin named `p` of the resistor `R1`.
+Pins can be referred to by using `[` and `]`. For example, `R1[p]` references the pin named `p` of the resistor `R1`. The pin description can appear before (`[p]R1`), after (`R1[p]`) or both (`[p]R1[n]`) depending on where it appears in a component chain discussed below.
 
 ## Translating, rotating and scaling/mirroring
 
