@@ -1,4 +1,4 @@
-It is possible to define subcircuits that can be reused. These subcircuits are solved first separately, and the relative position and orientation of these components are fixed. The subcircuit as a whole can then be used as a single component.
+It is possible to define subcircuits that can be reused. These subcircuits are solved first separately, and the relative position and orientation of these components are fixed. The subcircuit as a whole can then be used as a single component. A subcircuit can be rotated, mirrorred and translated.
 
 For example, the following subcircuit defines a low-pass RC filter subcircuit called `lpf`, and it has 2 pins: `R1[p]` and `diroutput[out]`.
 
