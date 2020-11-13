@@ -38,3 +38,7 @@ R <r> [p]OA1[n] <l u> GND
 ![example 2](https://raw.githubusercontent.com/svenboulanger/SimpleCircuit/master/docs/images/sample_wiki_2.svg)
 
 The first wire to the right (`<r>`) starts in the final pin of the resistor, and will end in pin `p` of the named opamp `OA1` (this is the positive pin). The second wire (`<l u>`) starts in the pin `n` of the same opamp (this is the negative input) and then goes on to the ground symbol.
+
+| :warning: WARNING          |
+|:---------------------------|
+| Most pins have a fixed orientation. If you violate these pin directions, SimpleCircuit will usually generated a warning. For example, let's take `X <r> R <u> X`. The wire `<r>` means that pin `a` of the resistor should be pointing left, while the `<u>` means that pin `b` should be pointing up. Both cannot be true at the same time because the pins of a resistor point in opposite directions, so SimpleCircuit generates a warning. Instead, change it to `X <r> R <r u> X` to get rid of the warning. |
