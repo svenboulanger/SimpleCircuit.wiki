@@ -41,4 +41,4 @@ The first wire to the right (`<r>`) starts in the final pin of the resistor, and
 
 | :warning: WARNING          |
 |:---------------------------|
-| Most pins have a fixed orientation. If you violate these pin directions, SimpleCircuit will usually generated a warning. For example, let's take `X <r> R <u> X`. The wire `<r>` means that pin `a` of the resistor should be pointing left, while the `<u>` means that pin `b` should be pointing up. Both cannot be true at the same time because the pins of a resistor point in opposite directions, so SimpleCircuit generates a warning. Instead, change it to `X <r> R <r u> X` to get rid of the warning. |
+| Most pins have a fixed orientation. If you violate these pin directions, SimpleCircuit will usually generate a warning. For example, let's take `X <r> R <u> X`. The wire `<r>` means that pin `a` of the resistor should be pointing left, while the `<u>` means that pin `b` should be pointing up. Both cannot be true at the same time because the pins of a resistor point in opposite directions, so SimpleCircuit generates a warning. Instead, change it to `X <r> R <r u> X` to get rid of the warning. |
