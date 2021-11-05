@@ -10,7 +10,11 @@ Components can have **properties** that can be set using the statement:
 - component.property = value
 ```
 
-The available properties are shown in the online version along with the components.
+The available properties are shown in the online version along with the components. Values can be strings, booleans or numbers. For example:
+
+```
+- R1.Flipped = true
+```
 
 ## Referring pins
 
