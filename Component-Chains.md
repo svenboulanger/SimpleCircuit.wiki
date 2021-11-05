@@ -4,6 +4,14 @@ Components are the building blocks that can be interconnected using **wires** vi
 
 Components can be **anonymous**, or **named**. If you give a component the shortest name possible (like `R` for a resistor), then the component is anonymous and cannot be re-referenced later. If you give the component a longer name (like `R1` for a resistor), then the component is named and will be re-referenced when the same name is used later (e.g. writing `R1` in multiple places will always refer to the same resistor).
 
+Components can have **properties** that can be set using the statement:
+
+```
+- component.property = value
+```
+
+The available properties are shown in the online version along with the components.
+
 ## Referring pins
 
 Pins can be referred to by using `[` and `]`. For example, `R1[p]` references the pin named `p` of the resistor `R1`. The pin description can appear before (`[p]R1`), after (`R1[p]`) or both (`[p]R1[n]`) depending on where it appears in a component chain discussed below.
