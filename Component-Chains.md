@@ -33,6 +33,10 @@ A wire has a certain direction, and optionally a distance or a minimum distance.
 | `s` or `d`  | South or downward direction. |
 | `w` or `l`  | West or left direction. |
 | `a` | Any direction specified by an angle immediately following it. E.g., `a -30` rotates 30 degrees clockwise, where 0 degrees is pointing right. |
+| `ne` | North-east (right-upward) direction. Same as `a 45` |
+| `se` | South-east (right-downward) direction. Same as `a -45` |
+| `sw` | South-west (left-downward) direction. Same as `a -135` |
+| `nw` | North-west (left-upward) direction. Same as `a 135` |
 
 Following the direction, a fixed distance can be specified by adding a number after the wire. Or, the direction can be followed by a `+` and a number that indicates a _minimum_ length.
 
