@@ -6,9 +6,13 @@ In many cases you want to align or space components. This can be done by using *
 ```
 The X or Y at the start indicates along which axis you want to space/align components. The chain works much like a regular chain, except that any wires defined in the chain are *not* drawn. For example:
 
-```(X GND1 <r 0> R1)```
+```
+(X GND1 <r 0> R1)
+(X GND1 <u> R1)
+(X GND1 <u d u d> R1)
+```
 
-Will align GND1 and R1 along the X-axis, because a an the wire would result in that kind of alignment, but, the wire is *not* drawn.
+All these virtual chains will align GND1 and R1 along the X-axis, because a an the wire would result in that kind of alignment, but, the wire is *not* drawn.
 
 This way you can also enforce minimum distances between elements. For example:
 
