@@ -35,4 +35,4 @@ GND <u> V <u r> [R1_p]LPF1
 LPF1[output] <r d> C <d> GND
 ```
 
-Note that the pin `R1[p]` cannot be shortened because it starts with a number (`1` and `1_p`).
+Note that the pin `R1[p]` cannot be shortened because its name would start with a number (`1` and `1_p`).
