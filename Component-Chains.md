@@ -10,6 +10,9 @@ Components can be **anonymous**, or **named**. If you give a component the short
 ```
 R1 <u r> R <r d> R <d l> R <l u> R1
 ```
+![example 1](https://raw.githubusercontent.com/svenboulanger/SimpleCircuit/master/docs/images/sample_wiki_1.svg#gh-light-mode-only)
+![example 1](https://raw.githubusercontent.com/svenboulanger/SimpleCircuit/master/docs/images/sample_wiki_1_dark.svg#gh-dark-mode-only)
+
 This makes a square of resistors (you can ignore the wires for now). Only the first and the last components are **named**, because they have to be recognized as a single resistor to complete the circle. All the intermediate **anonymous** resistors `R` will each be their own separate instance.
 
 ## Component properties
@@ -49,6 +52,9 @@ The version with parenthesis can be embedded in component chains. Our example of
 ```
 R1 <u r> R <r d> R(programmable) <d l> R <l u> R1
 ```
+![example 1](https://raw.githubusercontent.com/svenboulanger/SimpleCircuit/master/docs/images/sample_wiki_2.svg#gh-light-mode-only)
+![example 1](https://raw.githubusercontent.com/svenboulanger/SimpleCircuit/master/docs/images/sample_wiki_2_dark.svg#gh-dark-mode-only)
+
 Only one resistor would receive the arrow over it to indicate a programmable resistor.
 
 ## Component pins
@@ -98,7 +104,8 @@ A chain is a connected string of components. It combines wires and components in
 GND <u> V1
 ```
 
-![example 1](https://raw.githubusercontent.com/svenboulanger/SimpleCircuit/master/docs/images/sample_wiki_1.svg)
+![example 1](https://raw.githubusercontent.com/svenboulanger/SimpleCircuit/master/docs/images/sample_wiki_3.svg#gh-light-mode-only)
+![example 1](https://raw.githubusercontent.com/svenboulanger/SimpleCircuit/master/docs/images/sample_wiki_3_dark.svg#gh-dark-mode-only)
 
 This chain defines an _anonymous_ ground, then a wire that goes up (`u`), and finally a named voltage source (`V1`). By default, the wire in this example will start in the _last_ pin of the ground symbol, and will end in the _first_ pin of the voltage source. The order of pins is internal to the program, often chosen in such a way to cover the most common cases.
 
@@ -107,8 +114,11 @@ If you want a wire to connect to specific pins, then you can choose to use the f
 ```
 R <r> [p]OA1[n] <l u> GND
 ```
+
+![example 1](https://raw.githubusercontent.com/svenboulanger/SimpleCircuit/master/docs/images/sample_wiki_4.svg#gh-light-mode-only)
+![example 1](https://raw.githubusercontent.com/svenboulanger/SimpleCircuit/master/docs/images/sample_wiki_4_dark.svg#gh-dark-mode-only)
+
 Note that it is important that the `[p]` appears before `OA1`, as that is where the previous wire will end. The `[n]` pin of `OA1` is where the next wire will start.
-![example 2](https://raw.githubusercontent.com/svenboulanger/SimpleCircuit/master/docs/images/sample_wiki_2.svg)
 
 | :warning: WARNING          |
 |:---------------------------|
