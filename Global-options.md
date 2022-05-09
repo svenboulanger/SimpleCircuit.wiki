@@ -3,7 +3,7 @@ Global options allows some options to be applied everywhere without having to sp
 ```
 .options Key1 = Value1 Key2 = Value2 ...
 ```
-Where the key-value pairs are listed under the "Help"-tab under the "Global options" dropdown list.
+Where the key-value pairs are listed under the "Help"-tab under the "Global options" dropdown list ([link](https://svenboulanger.github.io/SimpleCircuit/)).
 
 These options typically only apply for any components and wires that come after it. For example:
 
