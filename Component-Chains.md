@@ -105,6 +105,8 @@ The algorithm will try to minimize the length of all the wires that don't have a
 
 For example, `<u a -20 d +25>` means a wire going up, then going right -20 degrees sloped downwards, then down by _at least_ 25 units.
 
+It is also possible to change the line style by either adding the word `dashed` or `dotted` somewhere in the wire. Doing so will style the whole wire (and not just one wire segment). Alternatively, an arrow can be added by adding the `arrow` keyword to the end of the wire definition.
+
 # Chains
 
 A chain is a connected string of components. It combines wires and components in a single statement. For example:
