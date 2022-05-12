@@ -41,14 +41,16 @@ These graphical elements can also be assigned a class-attribute, and a `begin=".
 ```
 .symbol ARROW
     <pin name="A" x="0" y="0" nx="-1" ny="0" />
+    <pin name="B" x="10" y="0" nx="1" ny="0" />
     <drawing>
         <line x1="0" y1="0" x2="5" y2="-5" end="arrow" />
+        <line x1="8" y1="0" x2="10" y2="0" />
     </drawing>
 .endsymbol
-R <r> ARROW
+R <a 45> ARROW(flip) <a 45> R
 ```
 
-This will make a slanted arrow component that can be connected to a wire. Any symbol can also be flipped (if that is still possible) using the `flip` variant.
+This will make a slanted arrow component that can be connected to a wire. Any custom symbol can also be flipped (if possible) using the `flip` variant.
 
 ### Tips using custom components
-Given the similarities with SVG, it is possible to first draft the component in an SVG, and then copy-paste the contents into the `<drawing>` tag by opening the SVG file in a text editor. Do note that any styling is ignored by default!
+Given the similarities with SVG, it is possible to first draft the component in an SVG editor, and then copy-paste the contents into the `<drawing>` tag by opening the SVG file in a text editor. Do note that any styling is ignored by default, for which you will need to use the accompanying CSS style!
