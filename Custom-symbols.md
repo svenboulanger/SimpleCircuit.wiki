@@ -1,0 +1,54 @@
+It is possible to define your own custom symbol using an SVG-like syntax. A custom symbol is defined as follows:
+
+```
+.symbol KEY
+    <pin ... />
+    <drawing>
+    </drawing>
+.endsymbol
+```
+
+The symbol definition is in XML format, and can contain a number of pins, as well as a `<drawing>` tag that contains elements that describe how the symbol should be drawn.
+
+## Pins
+
+Pins are defined as follows:
+
+```
+<pin x="5" y="-2" nx="-1" ny="0" name="hey" description="this is a description" />
+```
+
+This defines a pin at a location (5, -2), and it gives the pin a normal (direction) of (-1, 0). This means it is pointing to the left.
+The normal is optional, leaving out `nx` and `ny` will allow this pin to be connected from any direction. The description is also optional. Specifying a name allows the pin to be specified between `[` and `]`.
+
+## Drawing
+
+SimpleCircuit does not exactly support all graphical possibilities defined by the SVG standard. It has support for the following elements:
+
+* line: `<line x1="x1" y1="y1" x2="x2" y2="y2" />`
+* circle: `<circle cx="cx" cy="cy" />`
+* path: `<path d="..." />`
+  - Paths do not support arcs, but it should support all other types of paths like bezier curves.
+* polygon: `<polygon points="..." />`
+* polyline: `<polyline points="..." />`
+* text: `<text x="x" y="y" nx="nx" ny="ny" value="text" />`
+  - Note that `nx` and `ny` indicate how the text should expand. For example, `nx="1" ny="0"` will make sure the text is centered and on the right of the point.
+
+Note that the Y-axis points *down* (that is how SVG images do it), which is not the same how SimpleCircuit defines up and down when specifying wires.
+
+These graphical elements can also be assigned a class-attribute, and a `begin="..."`, `middle="..."` and/or `end="..."` attribute. The three last each can have a value of `"arrow"`, `"slash"` or `"dot"` which will add a marker at the begin/middle/end of the type arrow/slash/dot. For example:
+
+```
+.symbol ARROW
+    <pin name="A" x="0" y="0" nx="-1" ny="0" />
+    <drawing>
+        <line x1="0" y1="0" x2="5" y2="-5" end="arrow" />
+    </drawing>
+.endsymbol
+R <r> ARROW
+```
+
+This will make a slanted arrow component that can be connected to a wire. Any symbol can also be flipped (if that is still possible) using the `flip` variant.
+
+### Tips using custom components
+Given the similarities with SVG, it is possible to first draft the component in an SVG, and then copy-paste the contents into the `<drawing>` tag by opening the SVG file in a text editor. Do note that any styling is ignored by default!
