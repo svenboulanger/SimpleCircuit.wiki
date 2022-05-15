@@ -53,4 +53,20 @@ R <a 45> ARROW(flip) <a 45> R
 This will make a slanted arrow component that can be connected to a wire. Any custom symbol can also be flipped (if possible) using the `flip` variant.
 
 ### Tips using custom components
-Given the similarities with SVG, it is possible to first draft the component in an SVG editor, and then copy-paste the contents into the `<drawing>` tag by opening the SVG file in a text editor. Do note that any styling is ignored by default, for which you will need to use the accompanying CSS style!
+Given the similarities with SVG, it is possible to first draft the component in an SVG editor, and then copy-paste the contents into the `<drawing>` tag by opening the SVG file in a text editor. Note that the style attribute will be copied to the symbol.
+
+In many cases, the origin, scale and or rotation may be incorrect for usage in SimpleCircuit. You can use the `offset`, `scale` and `rotate` attribute on the `<drawing>` tag respectively to apply an additional transformation.
+
+For example:
+```
+.symbol MYSYMBOL
+    <pin x="0" y="0" />
+    <!-- Rotate the drawing by 45 degrees (north-east) -->
+    <drawing rotate="45">
+        <!-- This is a line to the right, but gets rotated around (0, 0) -->
+        <path d="M0 0 L10 0" style="stroke: red;" />
+    </drawing>
+.endsymbol
+
+X <r> MYSYMBOL
+```
