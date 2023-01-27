@@ -1,5 +1,3 @@
-# Sections
-
 Sections allow a SimpleCircuit code to be subdivided hierarchically. This is especially useful for slightly larger circuits. For example,
 
 ```
