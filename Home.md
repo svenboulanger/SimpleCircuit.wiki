@@ -30,3 +30,7 @@ Saving and opening files is done primarily through downloading/uploading SVG fil
 - The script.
 - The version of SimpleCircuit that generated the script.
 - The CSS style is necessary for the SVG itself anyway and does not require a separate metadata tag.
+
+## Errors and warnings
+
+Errors and warnings is shown under the preview pane. If those errors/warnings have references to the script, you can click it to automatically navigate to the origin of the diagnostic message.
