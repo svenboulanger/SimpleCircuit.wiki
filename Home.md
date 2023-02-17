@@ -5,7 +5,7 @@ You can find the information using the links in the sidebar.
 
 # Running the application in the browser
 
-SimpleCircuit is created using Blazor WASM, which means it runs in the browser. It has been [statically hosted as a GitHub page](https://svenboulanger.github.io/SimpleCircuit/).
+SimpleCircuit is created using C# and can use Blazor WASM to run in the browser. It has been [statically hosted as a GitHub page](https://svenboulanger.github.io/SimpleCircuit/).
 
 ## Usage
 
@@ -22,4 +22,11 @@ The textbox simply represents the file name used for the script (for downloading
 - **Render element bounds**: If _on_, the preview drawing will have bounding boxes drawn on top. When those bounding boxes are hovered with the mouse, they display the name of the component or wire. This can be useful to identify elements from the drawing.
 - **Auto update**: If _on_, the preview drawing is updated automatically when the contents of the script change. If _off_, a refresh button will appear that has to be pressed manually to regenerate the drawing.
 
+## Storage
 
+The application uses your local storage to store the script and style that has been previewed last. If you accidentally refresh or quit the application, just open the page again and your last work should still be there.
+
+Saving and opening files is done primarily through downloading/uploading SVG files. SimpleCircuit will store the following extra metadata with the SVG file:
+- The script.
+- The version of SimpleCircuit that generated the script.
+- The CSS style is necessary for the SVG itself anyway and does not require a separate metadata tag.
