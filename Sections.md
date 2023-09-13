@@ -37,12 +37,10 @@ GND1 <u r> R <r> X1
 
 It works by finding the defined section block called `A`, and parsing its contents again but assuming it is inside a `.section B` block.
 
-<a href="https://raw.githubusercontent.com/svenboulanger/SimpleCircuit/master/docs/images/sample_wiki_sections_1.svg#gh-light-mode-only">
-  <img src="https://raw.githubusercontent.com/svenboulanger/SimpleCircuit/master/docs/images/sample_wiki_sections_1.svg#gh-light-mode-only" />
-</a>
-<a href="https://raw.githubusercontent.com/svenboulanger/SimpleCircuit/master/docs/images/sample_wiki_sections_1_dark.svg#gh-dark-mode-only">
-  <img src="https://raw.githubusercontent.com/svenboulanger/SimpleCircuit/master/docs/images/sample_wiki_sections_1_dark.svg#gh-dark-mode-only" />
-</a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/svenboulanger/SimpleCircuit/master/docs/images/sample_wiki_sections_1_dark.svg" />
+  <img src="https://raw.githubusercontent.com/svenboulanger/SimpleCircuit/master/docs/images/sample_wiki_sections_1.svg" />
+</picture>
 
 The components that are in section `B` are now distinct from those in `A`. This means that you can still change properties, variants and connections to components inside the section. For example, adding this line to the last example:
 
@@ -50,9 +48,7 @@ The components that are in section `B` are now distinct from those in `A`. This 
 B/GND1(signal)
 ```
 
-<a href="https://raw.githubusercontent.com/svenboulanger/SimpleCircuit/master/docs/images/sample_wiki_sections_2.svg#gh-light-mode-only">
-  <img src="https://raw.githubusercontent.com/svenboulanger/SimpleCircuit/master/docs/images/sample_wiki_sections_2.svg#gh-light-mode-only" />
-</a>
-<a href="https://raw.githubusercontent.com/svenboulanger/SimpleCircuit/master/docs/images/sample_wiki_sections_2_dark.svg#gh-dark-mode-only">
-  <img src="https://raw.githubusercontent.com/svenboulanger/SimpleCircuit/master/docs/images/sample_wiki_sections_2_dark.svg#gh-dark-mode-only" />
-</a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/svenboulanger/SimpleCircuit/master/docs/images/sample_wiki_sections_2_dark.svg" />
+  <img src="https://raw.githubusercontent.com/svenboulanger/SimpleCircuit/master/docs/images/sample_wiki_sections_2.svg" />
+</picture>
