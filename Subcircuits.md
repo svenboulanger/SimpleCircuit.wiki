@@ -16,6 +16,11 @@ You can specify any pin of any component in the subcircuit to be used as a pin f
 GND <u> V <u r> LPF1 <r> LPF2 <r> LPF3
 ```
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/svenboulanger/SimpleCircuit/master/docs/images/sample_wiki_subckt_1_dark.svg" />
+  <img src="https://raw.githubusercontent.com/svenboulanger/SimpleCircuit/master/docs/images/sample_wiki_subckt_1.svg" />
+</picture>
+
 If you want to refer to a specific pin of the subcircuit, you can always use the format `component_pin`. For example:
 
 ```
