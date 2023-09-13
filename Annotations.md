@@ -17,6 +17,11 @@ R1
 ||
 ```
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/svenboulanger/SimpleCircuit/master/docs/images/sample_wiki_annotations_1_dark.svg" />
+  <img src="https://raw.githubusercontent.com/svenboulanger/SimpleCircuit/master/docs/images/sample_wiki_annotations_1.svg" />
+</picture>
+
 Annotation boxes define a number of variants and properties that can control what they look like. They can also be labeled.
 
 ## Properties
@@ -93,3 +98,8 @@ Athreshold Atrigger NPN1 INV1
 ORrst
 ||
 ```
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/svenboulanger/SimpleCircuit/master/docs/images/sample_wiki_annotations_2_dark.svg" />
+  <img src="https://raw.githubusercontent.com/svenboulanger/SimpleCircuit/master/docs/images/sample_wiki_annotations_2.svg" />
+</picture>
