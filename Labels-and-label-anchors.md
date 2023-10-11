@@ -9,7 +9,7 @@ Labels are usually attached to an *anchor point*. These anchor points can be ind
 
 ```
 BLOCK("label", anchor1=5) // Place label 1 on anchor 5
-BLOCK("r", anchor1="ne") // Place label 1 in the north-east of the block
+BLOCK("r", "s", anchor2="ne") // Place label 2 in the north-east of the block
 ```
 
 You can also tweak the position and orientation of labels in a similar way:
@@ -18,9 +18,9 @@ You can also tweak the position and orientation of labels in a similar way:
 BLOCK("label", anchor1="ne", expand1=(1,-1), offset1=(2,-2))
 ```
 
-The `expand#` property will tell SimpleCircuit in which direction text can expand without hitting too many other things. This expansion direction is local to the component, so if the component is rotated, scaled, or flipped, the expansion direction will transform accordingly.
-The `offset#` property will tell Simplecircuit how much the label is offset compared to its anchor point. Unlike the expansion direction, text is simply offset in global coordinates.
-The `anchor#` property will tell SimpleCircuit which anchor point to use. For a lot of the components, anchor points also have named points, usually named after compass directions. For example, for a "box", we have:
+The `expand#` property will tell SimpleCircuit in which direction label `#` can expand without hitting too many other things. This expansion direction is local to the component, so if the component is rotated, scaled, or flipped, the expansion direction will transform accordingly.
+The `offset#` property will tell Simplecircuit how much the label is offset compared to its anchor point. Unlike the expansion direction, text is simply offset in global coordinates and not transformed along with the component.
+The `anchor#` property will tell SimpleCircuit which anchor point to use. For a lot of the components, anchor points can also be named, usually after compass directions. For example, for a "box", we have:
 
 ```
        nnw      n     nne
