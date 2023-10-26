@@ -2,24 +2,26 @@ It is possible to define your own custom symbol using an SVG-like syntax. A cust
 
 ```
 .symbol KEY
-    <pin ... />
+    <pins>
+    </pins>
     <drawing>
     </drawing>
 .endsymbol
 ```
 
-The symbol definition is in XML format, and can contain a number of pins, as well as a `<drawing>` tag that contains elements that describe how the symbol should be drawn.
+The symbol definition is in XML format, and has a `<pins>` tag containing all pins, as well as a `<drawing>` tag that describes how the component should be drawn.
 
 ## Pins
 
 Pins are defined as follows:
 
 ```
-<pin x="5" y="-2" nx="-1" ny="0" name="hey" description="this is a description" />
+<pin x="5" y="-2" nx="-1" ny="0" name="hey" alias="alias1 alias2" description="this is a description" />
 ```
 
-This defines a pin at a location (5, -2), and it gives the pin a normal (direction) of (-1, 0). This means it is pointing to the left.
-The normal is optional, leaving out `nx` and `ny` will allow this pin to be connected from any direction. The description is also optional. Specifying a name allows the pin to be specified between `[` and `]`.
+This defines a pin at a location `(5, -2)`, and it gives the pin a normal (direction) of `(-1, 0)`. This means the pin will point to the left.
+The normal is optional, leaving out `nx` and `ny` will allow this pin to be connected from any direction without the component orientation to be affected by wires connected to that pin. The description is also optional. Specifying a name allows the pin to be specified between `[` and `]`.
+Aliases allow the pin to be referenced by multiple names. Separate the names in the alias attribute by spaces, comma's or semicolons.
 
 ## Drawing
 
