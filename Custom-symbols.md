@@ -127,3 +127,24 @@ In many cases, the `variant` attribute can be just specified on the tag itself, 
 .endsymbol
 X <r> TEST(twosided) <r> TEST
 ```
+
+## Libraries
+
+It is possible to make an XML file with custom symbols, and load them in the online SimpleCircuit tool. In order to load the XML, simply drag the XML file over the drop zone (the preview). The XML file will be stored in the browser's *local storage* of the browser such that it can be loaded the next time you start the web tool. Removing, enabling or disabling previously loaded libraries can be managed from the *Libraries* tab. Enabled libraries will also show up in the *Help* tab, with their documentation, like any other component.
+
+The XML file should have the format:
+
+```
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<symbols>
+    <symbol key="KEY1" description="Description of KEY1." category="Category">
+        <pins>
+        </pins>
+        <drawing>
+        </drawing>
+    </symbol>
+    <!-- More symbol tags can follow -->
+</symbols>
+```
+
+Note however that the library settings are **not** saved in the SVG file. So if you load the SVG file from another browser or PC, you will likely not see the same circuit diagram, unless the relevant libraries are loaded in both browsers.
