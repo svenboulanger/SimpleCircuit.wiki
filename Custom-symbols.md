@@ -32,8 +32,9 @@ SimpleCircuit does not exactly support all graphical possibilities defined by th
 * polygon: `<polygon points="..." />`
 * polyline: `<polyline points="..." />`
 * group: `<g>` with support for the transform definition.
-* text: `<text x="x" y="y" nx="nx" ny="ny" value="text" />`
+* text: `<text x="x" y="y" nx="nx" ny="ny" value="text" />` with limited options.
   - Note that `nx` and `ny` indicate how the text should expand. For example, `nx="1" ny="0"` will make sure the text is centered and on the right of the point.
+* label: `<label x="x" y="y" nx="nx" ny="ny" />` defines a label anchor point.
 
 Note that the Y-axis points *down* (that is how SVG does it).
 
