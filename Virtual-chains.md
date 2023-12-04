@@ -13,7 +13,7 @@ The X and/or Y at the start indicates along which axis you want to space/align c
 (x GND1 <u d u d> R1)
 ```
 
-All these virtual chains will align `GND1` and `R1` along the X-axis, because the imaginary wire would lead to the that if it *were* drawn.
+All these virtual chains will align `GND1` and `R1` along the X-axis, because the imaginary wire would lead to that if it *were* drawn.
 This way you can also enforce minimum distances between elements. For example:
 
 ```
