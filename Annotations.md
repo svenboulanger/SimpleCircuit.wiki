@@ -30,35 +30,31 @@ Annotation boxes define a number of variants and properties that can control wha
 |:-:|-|
 | radius | If non-zero, the corners of the annotation box are rounded with this radius. |
 | margin | Sets all margins to the same value (see below). |
-| ml, marginleft | Sets the margin on the left of components. |
-| mr, marginright | Sets the margin on the right of components. |
-| mt, margintop | Sets the margin on the top of components. |
-| mb, marginbottom | Sets the margin on the bottom of components. |
-| mw, marginwire | Sets the margin for wires. |
-| mws, marginwirestart | When the annotation is a "poly" variant, sets the margin for the start of the wire. |
-| mwe, marginwireend | When the annotation is a "poly" variant, sets the margin for the end of the wire. |
-| tol, tolerance | When the annotation is a "poly" variant, sets the tolerance for coordinates of the annotation region that should be considered on the same side. This is used to be able to determine the placement of the annotation box label. |
+| leftmargin, ml | Sets the margin on the left of components. |
+| rightmargin, mr | Sets the margin on the right of components. |
+| topmargin, mt | Sets the margin on the top of components. |
+| bottommargin, mb | Sets the margin on the bottom of components. |
+| wiremargin, wm | Sets the margin for wires. |
+| wirestartmargin, wsm | When the annotation is a "poly" variant, sets the margin for the start of the wire. |
+| wireendmargin, wem | When the annotation is a "poly" variant, sets the margin for the end of the wire. |
+| tolerance, tol | When the annotation is a "poly" variant, sets the tolerance for coordinates of the annotation region that should be considered on the same side. This is used to be able to determine the placement of the annotation box label. |
+| labelmargin, lm | The margin of the label to the edge. |
+
+As all annotations can contain labels, the properties for managing labels can also be used.
 
 ## Variants
 
 | Variant | Description |
 |:-:|-|
 | poly | If not added, then the annotation is a simple box. If added, then a convex polygon is constructed around all drawn components and wires included in the annotation, according to the margin-related properties above. |
-| left | (default) If added, then the label is placed on the left side. Cannot be combined with `center` or `right`. |
-| center | If added, then the label is centered above the annotation. Cannot be combined with `left` or `right`. |
-| right | If added, then the label is placed on the right side. Cannot be combined with `left` or `center`. |
-| top | (default) If added, then the label is placed at the top of the annotation. Cannot be combined with `middle` or `bottom`. |
-| middle | If added, then the label is placed in the middle of the annotation. Cannot be combined with `top` or `bottom`. |
-| bottom | If added, then the label is placed at the bottom of the annotation. Cannot be combined with `top` or `middle`. |
-| inside | If added, then the label is placed on the inside of the annotation. |
-| over | If added, the annotation box is placed over all components and wires. If not, then it is placed below all components and wires. |
+| over | If added, the annotation box is placed over all previous components and wires. If not, then it is placed below all components and wires. |
 
 ## Examples
 
 An example that shows how several of these can be used can be found here:
 
 ```
-.options JumpOverWires = true
+.variant wire jump
 
 // External circuitry
 GND <u> S1(push, "S_1") <u> Xtrigger <u> R2("R_2") <u r +20> Xr1c1 <r> Xvcc
@@ -76,7 +72,7 @@ Xthreshold <r +30> Xthresh("6\nthreshold", forced, angle=90) <r +30> [inp]Athres
 Xvcc <d> |t555| R <d 15 x d> R <d x d> R || <d +15> Xgnd("1\ngnd", forced) <d> GND
 X <r 10> Xp5 <r 10> [inn]Athreshold(diffin)
 X <r> [inn]Atrigger(diffin)
-Xp5 <u +40> Tp5("5")
+Xp5 <u +60> Tp5("5")
 
 (x Xthresh <r +25> Xvcc)
 
@@ -93,10 +89,10 @@ Tp4("4\nreset") <d> INV <d r> [a]ORrst
 (y Tp4 <u 0> Tp5)
 
 // Add more stuff to the 555 annotation box
-|t555 "555" top right radius=2 mt=10|
+|t555 "555" anchor1=2 radius=2 mt=20|
 Athreshold Atrigger NPN1 INV1
 ORrst
-||
+|-----------------------------------|
 ```
 
 <picture>
